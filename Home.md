@@ -38,8 +38,7 @@ Implement one of the synchronization algorithms for accessing shared resources O
 
 ## Communication(+1p)
 Use of pub/sub messaging mechanism for node to node communications
-* <No ideas yet>
-
+* No ideas yet
 
 #Extra functionality
  
@@ -54,7 +53,7 @@ Use of pub/sub messaging mechanism for node to node communications
 ## Loading (ver1)
 * Before networking, host can load existing document, when clients join  file is shared with clients
 ## Handle all exceptions
-* Known issues: <issue>
+* Known issues: issue
 
  
 
